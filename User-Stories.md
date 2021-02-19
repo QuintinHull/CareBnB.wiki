@@ -18,7 +18,9 @@
 
   * As someone hosting a spot, I want to be able to show my sponsorship cost, so that funders can offer to sponsor a guests stay.
 
-  * As a guest/someone booking a spot, I want to be able to select when I will be staying at the spot, so that I know when I have shelter.
+  * As someone hosting a spot, I want to be able to check a guest out, so that my spots capacity stays as accurate. 
+
+  * As a guest/someone booking a spot, I want to be able to book a spot, so that I know I have shelter.
 
   * As a guest, I want to be able to indicate how large of a group I have, so we can find the right spot that will fit us.
 
